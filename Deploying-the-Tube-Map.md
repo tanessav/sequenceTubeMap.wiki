@@ -10,6 +10,7 @@ If you want to deploy changes you've made to the frontend, you need to update th
 * Copy all the new frontend files from there into the `newfrontend` directory: `cp -r * ../../../newfrontend` so that you don't lose all your new files when checking out the gh-pages branch
 * Checkout the gh-pages branch of the previous frontend files: `git checkout origin/gh-pages`
 * Create a new gh-pages branch for the new frontend files: `git checkout -b gh-pages`
+* Switch to the sequenceTubeMap directory from the current directory you're in: `cd ../..`
 * Copy the new frontend files back into current directory: `cp -r ../newfrontend/* .`
 * Add and commit the new frontend files using `git commit -a`
 * Push the changes to your gh-pages branch
