@@ -7,7 +7,7 @@ If you want to deploy changes you've made to the frontend, you need to update th
 * Run `node_modules/gulp/bin/gulp.js` to build the frontend into the `sequenceTubeMap/frontend/dist` directory
 * Create a new directory outside of the `sequenceTubeMap` directory. For example, you can name the directory `newfrontend`
 * Switch to the `sequenceTubeMap/frontend/dist` folder
-* Copy all the new frontend files from there into the `newfrontend` directory: `cp -r* ../../../newfrontend` so that you don't lose all your new files when checking out the gh-pages branch
+* Copy all the new frontend files from there into the `newfrontend` directory: `cp -r * ../../../newfrontend` so that you don't lose all your new files when checking out the gh-pages branch
 * Checkout the gh-pages branch of the previous frontend files: `git checkout origin/gh-pages`
 * Create a new gh-pages branch for the new frontend files: `git checkout -b gh-pages`
 * Copy the new frontend files back into current directory: `cp -r ../newfrontend/* .`
