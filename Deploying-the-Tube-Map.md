@@ -13,3 +13,12 @@ If you want to deploy changes you've made to the frontend, you need to update th
 * Copy the new frontend files back into current directory: `cp -r ../newfrontend/* .`
 * Add and commit the new frontend files using `git commit -a`
 * Push the changes to your gh-pages branch
+
+
+## Backend
+To deploy changes on the backend, you'll need an account on the Azure server where the backend is hosted on. Any changes must be updated and copied on to the Azure server. The folder group owner must also add your account to the group so that you can run pm2 commands. 
+* Login to the Azure server with your ssh key
+* Run `git fetch` from the sequence tube map origin/master repo to update the server with your changes
+* Run `git checkout origin/master`
+* In order to run pm2 commands to restart the server, change $HOME to /home/wolfgang like this: `env HOME=/home/wolfgang pm2 list`
+* Restart the backend server with the command: `pm2 restart all`
